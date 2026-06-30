@@ -21,7 +21,7 @@ Ein visueller Style-Picker für Claude Code. Generiert eine Live-Demo-Seite mit 
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-designer-skill
+git clone https://github.com/josh0078/claude-designer-skill
 cd claude-designer-skill
 chmod +x install.sh
 ./install.sh
@@ -30,7 +30,7 @@ chmod +x install.sh
 Oder als Einzeiler:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-designer-skill ~/.claude/skills/designer
+git clone https://github.com/josh0078/claude-designer-skill ~/.claude/skills/designer
 ```
 
 ## Benutzung
